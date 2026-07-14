@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maruti Car Showroom</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f4f4;
+}
+
+header{
+background:#003366;
+color:white;
+padding:15px 50px;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1600") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.overlay{
+background:rgba(0,0,0,.55);
+padding:50px;
+border-radius:10px;
+color:white;
+}
+
+.overlay h1{
+font-size:50px;
+}
+
+.overlay p{
+margin:20px 0;
+font-size:20px;
+}
+
+button{
+padding:15px 35px;
+background:#ff0000;
+border:none;
+color:white;
+font-size:18px;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#cc0000;
+}
+
+section{
+padding:70px;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+color:#003366;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+}
+
+.card{
+width:300px;
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+}
+
+.card p{
+padding:0 15px 20px;
+}
+
+.services{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.service{
+background:white;
+padding:30px;
+width:250px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,.2);
+}
+
+.contact{
+background:#003366;
+color:white;
+text-align:center;
+padding:60px;
+}
+
+input,textarea{
+width:80%;
+padding:12px;
+margin:10px;
+border:none;
+border-radius:5px;
+}
+
+footer{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+flex-direction:column;
+margin-top:15px;
+}
+
+nav ul li{
+margin:10px 0;
+}
+
+.overlay h1{
+font-size:32px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<h2>🚗 MARUTI</h2>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#cars">Cars</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="overlay">
+
+<h1>Welcome to Maruti Suzuki</h1>
+
+<p>Drive Your Dream Car Today</p>
+
+<button onclick="showMessage()">Explore Cars</button>
+
+</div>
+
+</section>
+
+<section id="cars">
+
+<h2>Popular Cars</h2>
+
+<div class="container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600">
+<h3>Swift</h3>
+<p>Starting Price ₹6.49 Lakh</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600">
+<h3>Baleno</h3>
+<p>Starting Price ₹7.25 Lakh</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=600">
+<h3>Brezza</h3>
+<p>Starting Price ₹8.69 Lakh</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="service">
+<h3>New Cars</h3>
+<p>Latest Maruti Suzuki models available.</p>
+</div>
+
+<div class="service">
+<h3>Service Center</h3>
+<p>Authorized service and maintenance.</p>
+</div>
+
+<div class="service">
+<h3>Finance</h3>
+<p>Easy EMI and finance options.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Contact Us</h2>
+
+<input type="text" placeholder="Your Name"><br>
+
+<input type="email" placeholder="Your Email"><br>
+
+<textarea rows="5" placeholder="Message"></textarea><br>
+
+<button onclick="sendMessage()">Send Message</button>
+
+</section>
+
+<footer>
+
+© 2026 Maruti Suzuki Demo Website
+
+</footer>
+
+<script>
+
+function showMessage(){
+
+alert("Welcome to Maruti Suzuki!");
+
+}
+
+function sendMessage(){
+
+alert("Thank you! Your message has been received.");
+
+}
+
+</script>
+
+</body>
+</html>
